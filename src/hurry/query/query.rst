@@ -330,7 +330,7 @@ You can chain set queries:
   >>> displayQuery(set.AnyOf(f1, ['a']) & Eq(f2, 1))
   [1, 2]
 
-The ``set` module also supports ``zc.catalog`` extents. The first query is
+The ``set`` module also supports ``zc.catalog`` extents. The first query is
 ``ExtentAny``, which returns all douments matching the extent. If the the
 extent is ``None``, all document ids are returned:
 
